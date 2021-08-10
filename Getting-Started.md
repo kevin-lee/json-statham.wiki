@@ -1,7 +1,7 @@
-#Getting Started with JSON Statham
+# Getting Started with JSON Statham
 
-##Get JSON Statham
-###Maven Users
+## Get JSON Statham
+### Maven Users
 
 ```xml
   <repositories>
@@ -43,11 +43,11 @@
 
   </dependencies>
 ```
-###Download
+### Download
 It will be added... 
 
 
-##Create JSON Statham object
+## Create JSON Statham object
 ```java
 import org.elixirian.jsonstatham.core.JsonStatham;
 import org.elixirian.jsonstatham.core.reflect.ReflectionJsonStathams;
@@ -59,7 +59,7 @@ import org.elixirian.jsonstatham.core.reflect.ReflectionJsonStathams;
 final JsonStatham jsonStatham = ReflectionJsonStathams.newReflectionJsonStathamInAction();
 
 ```
-##Converting Java object to JSON / JSON to Java object
+## Converting Java object to JSON / JSON to Java object
  * Target object:
 
 ```java
@@ -110,7 +110,7 @@ final Pojo pojo = jsonStatham.convertFromJson(Pojo.class, json);
 ```
 
 
-##JSON Statham with the Spring MVC
+## JSON Statham with the Spring MVC
 
 **For more details, please check out the [JSON Statham with the Spring MVC](JSON Statham with the Spring MVC) page.**
 
@@ -188,7 +188,7 @@ public class ProductController
 
 
 
-##JSON Statham with Hibernate
+## JSON Statham with Hibernate
 Since the entity objects are proxied by Hibernate (internally by Javassist), getting the object fields directly from the object won't work.  In this case, using ```@ValueAccessor``` (```org.elixirian.jsonstatham.annotation.ValueAccessor```) can easily solve the issue.
 ```java
 import java.math.BigDecimal;
@@ -263,10 +263,10 @@ public class Product
 ```
 
 
-##Use Low-Level API
+## Use Low-Level API
 * Currently JSON Statham doesn't work on Android since it uses [ASM](http://asm.ow2.org), a bytecode manipulation libarary. Supporting Android will be done in the future.  Until then, you can still use JSON Statham by using low-level API. It is just like using [org.json](http://www.json.org/java/index.htm) library (yet JSON Statham's low-level API is supposed to work faster than org.json). It is certainly not convenient to use but can be an workaround for now.
 
-###JsonObject
+### JsonObject
 
 ```java
 import org.elixirian.jsonstatham.core.convertible.JsonObject;
@@ -293,7 +293,7 @@ name: Kevin
 ```
 
 
-###JsonArray
+### JsonArray
 ```java
 import org.elixirian.jsonstatham.core.convertible.JsonArray;
 import org.elixirian.jsonstatham.core.convertible.JsonArrayWithOrderedJsonObject;
